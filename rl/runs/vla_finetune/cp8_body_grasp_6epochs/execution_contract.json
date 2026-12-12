@@ -1,0 +1,35 @@
+{
+  "pose": {
+    "gap": 0.058,
+    "forward": 0.025,
+    "z_offset": -0.008,
+    "thumb_profile": [
+      [
+        -1.0472,
+        1.22173,
+        0.20944,
+        0.18629,
+        1.5708
+      ],
+      [
+        -0.95604,
+        0.81983,
+        0.20944,
+        0.69813,
+        1.5708
+      ]
+    ]
+  },
+  "finger_profile": [
+    1,
+    1,
+    0,
+    0
+  ],
+  "thumb_base": 0.9,
+  "thumb_flex": 0.85,
+  "fixed_pre": true,
+  "clearance": 0.16,
+  "executor": "vla.probe_bottle_body_wrap.probe",
+  "deployment_requirement": "The macro executor must apply the stored thumb opening/closure profile. Default synergy-only execution is incompatible."
+}
